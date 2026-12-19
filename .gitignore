@@ -1,0 +1,7 @@
+bin/
+obj/
+*.log
+.vscode/
+.idea/
+**/data/battle_report.txt
+**/data/characters_saved.json

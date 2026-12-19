@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "Лицар",
+    "MaxHealth": 100,
+    "Health": 100,
+    "BaseAttack": 22,
+    "BaseDefense": 6,
+    "RegenRate": 5,
+    "Items": [
+      { "Type": "HealthPotion", "Value": 30 },
+      { "Type": "DamageBomb", "Value": 35 }
+    ]
+  },
+  {
+    "Name": "Гоблін",
+    "MaxHealth": 80,
+    "Health": 80,
+    "BaseAttack": 18,
+    "BaseDefense": 4,
+    "RegenRate": 2,
+    "Items": []
+  }
+]

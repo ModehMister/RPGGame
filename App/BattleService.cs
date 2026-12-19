@@ -97,8 +97,10 @@ public sealed class BattleService
         ArgumentNullException.ThrowIfNull(hero);
         ArgumentNullException.ThrowIfNull(enemy);
 
+        _output.WriteLine(string.Empty);
+        _output.WriteLine($"========================================");
         _output.WriteLine($"=== Бій: {hero.Name} vs {enemy.Name} ({DateTime.Now:yyyy-MM-dd HH:mm:ss}) ===");
-        _logger.Info($"Старт бою: {hero.Name} ({hero.Health}/{hero.MaxHealth}) vs {enemy.Name} ({enemy.Health}/{enemy.MaxHealth}).");
+        _logger.Info($"---------- СТАРТ БОЮ: {hero.Name} ({hero.Health}/{hero.MaxHealth}) vs {enemy.Name} ({enemy.Health}/{enemy.MaxHealth}) ----------");
         _output.WriteLine($"{hero.Name} — {hero.CharacterInventory.Describe()}");
 
         _output.WriteLine("--- Хід 1 ---");
@@ -118,6 +120,6 @@ public sealed class BattleService
         _output.WriteLine($"{enemy.Name}: {enemy.Health}/{enemy.MaxHealth} HP");
 
         SaveParty(new[] { hero, enemy });
-        _logger.Info("Бій завершено.");
+        _logger.Info("---------- БІЙ ЗАВЕРШЕНО ----------" + Environment.NewLine);
     }
 }
